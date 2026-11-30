@@ -1,0 +1,1 @@
+loadusr -Wn movimiento_xz_accelstepper ./hal_python_movimiento_xz_accelstepper.py
